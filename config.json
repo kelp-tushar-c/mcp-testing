@@ -1,0 +1,7 @@
+{
+    "app_name": "Inventory Billing System",
+    "version": "1.0.0",
+    "currency": "INR",
+    "debug": true,
+    "max_items": 100
+}
