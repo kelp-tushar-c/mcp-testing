@@ -16,6 +16,8 @@ def main():
         {"name": "Laptop", "price": 50000},
         {"name": "Mouse", "price": 1200},
         {"name": "Keyboard", "price": 2500},
+        {"name": "CPU", "price": 40000},
+        {"name": "Graphics Card", "price": 80000},
     ]
 
     total = calculate_total(items)
