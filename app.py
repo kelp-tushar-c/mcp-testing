@@ -1,4 +1,4 @@
-from utils import calculate_total, format_currency
+from utils import calculate_total, format_currency, apply_discount
 import json
 
 CONFIG_FILE = "config.json"
@@ -19,6 +19,8 @@ def main():
     ]
 
     total = calculate_total(items)
+    discounted_total = apply_discount(total, 10)
+
 
     print("=" * 40)
     print(config["app_name"])
@@ -29,6 +31,8 @@ def main():
 
     print("-" * 40)
     print(f"Total: {format_currency(total)}")
+
+    print(f"Discounted Total: {format_currency(discounted_total)}")
 
 
 if __name__ == "__main__":
